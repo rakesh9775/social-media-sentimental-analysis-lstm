@@ -1,0 +1,6 @@
+{
+  "test_accuracy": 1.0,
+  "max_len": 40,
+  "dataset_rows": 450,
+  "epochs_run": 12
+}

@@ -1,0 +1,1 @@
+Tweets.csv is an educational demonstration dataset created for this mini-project package. It contains 450 short example posts: 150 positive, 150 negative, and 150 neutral. It is not a real scraped social-media dataset. Replace it with a licensed real-world dataset for research-grade evaluation.
